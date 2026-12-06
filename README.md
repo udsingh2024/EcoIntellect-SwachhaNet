@@ -1,6 +1,13 @@
-﻿# SwachhaNet â€” Digital Brain for Waste Management
+# SwachhaNet — Digital Brain for Waste Management
 
-## ðŸš€ Quick Start (Windows)
+> **Team project, Hackathon 4.0 at SRMS CET Bareilly (April 2026),** theme "Tech Solutions for Advancing SDGs". Original team repo: [vineetsaini10/finalsrmsproject](https://github.com/vineetsaini10/finalsrmsproject).
+
+SwachhaNet (EcoIntellect) helps Indian cities manage waste. Citizens report waste with a photo, a PyTorch model classifies the waste type, and authorities track complaints, workers and hotspots on a dashboard.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+
+## 🚀 Quick Start (Windows)
 To run the entire system (AI, Backend, and Frontend):
 1. Ensure both **Python 3.10+** and **Node.js 18+** are installed and added to your **System PATH**.
 2. Double-click **`run_all.bat`** in the root directory.
@@ -20,9 +27,9 @@ A full-stack AI-powered Waste Management System for Indian Urban Local Bodies (U
 
 ```
 swachhanet/
-â”œâ”€â”€ frontend/        # React.js + Next.js (Citizen & Authority Dashboards)
-â”œâ”€â”€ backend/         # Node.js + Express + Mongoose (MongoDB ODM)
-â””â”€â”€ aiml/            # Python FastAPI + ML Models
+├── frontend/        # React.js + Next.js (Citizen & Authority Dashboards)
+├── backend/         # Node.js + Express + Mongoose (MongoDB ODM)
+└── aiml/            # Python FastAPI + ML Models
 ```
 
 ## Quick Start
@@ -38,7 +45,7 @@ swachhanet/
 ```bash
 docker-compose up --build
 ```
-Everything starts automatically â€” MongoDB, Redis, Backend, AI, Frontend.
+Everything starts automatically — MongoDB, Redis, Backend, AI, Frontend.
 
 ### 2. Manual Setup
 
@@ -68,7 +75,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload --port 8000
 ```
 
-**MongoDB** (no migration needed â€” Mongoose creates collections automatically):
+**MongoDB** (no migration needed — Mongoose creates collections automatically):
 ```bash
 # Install MongoDB Community 7.0 from https://www.mongodb.com/try/download/community
 # Default connection: mongodb://localhost:27017/swachhanet
@@ -142,7 +149,7 @@ Production hardening included:
 - **Frontend:**  Next.js 14, React 18, Tailwind CSS, Mapbox GL, Chart.js, Zustand, React Query
 - **Backend:**   Node.js, Express.js, **Mongoose (MongoDB ODM)**, Redis, JWT, Multer, Bull
 - **AI:**        FastAPI, PyTorch EfficientNet-B3, Scikit-learn DBSCAN, **PyMongo**, LSTM forecasting
-- **Database:**  **MongoDB 7.0** â€” documents, embedded subdocs, geo indexes (2dsphere)
+- **Database:**  **MongoDB 7.0** — documents, embedded subdocs, geo indexes (2dsphere)
 - **Cloud:**     AWS (ECS Fargate, **DocumentDB** or Atlas, ElastiCache, S3), Cloudflare CDN
 - **Maps:**      Mapbox GL JS + Google Maps Geocoding API
 
